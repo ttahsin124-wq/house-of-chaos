@@ -22,6 +22,7 @@
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/ttahsin124-wq/house-of-chaos/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/ttahsin124-wq/house-of-chaos/tree/master/1807-evaluate-the-bracket-pairs-of-a-string) |
 | [1882-process-tasks-using-servers](https://github.com/ttahsin124-wq/house-of-chaos/tree/master/1882-process-tasks-using-servers) |
+| [1992-find-all-groups-of-farmland](https://github.com/ttahsin124-wq/house-of-chaos/tree/master/1992-find-all-groups-of-farmland) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/ttahsin124-wq/house-of-chaos/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2097-valid-arrangement-of-pairs](https://github.com/ttahsin124-wq/house-of-chaos/tree/master/2097-valid-arrangement-of-pairs) |
 | [2256-minimum-average-difference](https://github.com/ttahsin124-wq/house-of-chaos/tree/master/2256-minimum-average-difference) |
@@ -237,6 +238,7 @@
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/ttahsin124-wq/house-of-chaos/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [1254-number-of-closed-islands](https://github.com/ttahsin124-wq/house-of-chaos/tree/master/1254-number-of-closed-islands) |
 | [1267-count-servers-that-communicate](https://github.com/ttahsin124-wq/house-of-chaos/tree/master/1267-count-servers-that-communicate) |
+| [1992-find-all-groups-of-farmland](https://github.com/ttahsin124-wq/house-of-chaos/tree/master/1992-find-all-groups-of-farmland) |
 ## Sorting
 |  |
 | ------- |
@@ -352,6 +354,7 @@
 | ------- |
 | [1254-number-of-closed-islands](https://github.com/ttahsin124-wq/house-of-chaos/tree/master/1254-number-of-closed-islands) |
 | [1267-count-servers-that-communicate](https://github.com/ttahsin124-wq/house-of-chaos/tree/master/1267-count-servers-that-communicate) |
+| [1992-find-all-groups-of-farmland](https://github.com/ttahsin124-wq/house-of-chaos/tree/master/1992-find-all-groups-of-farmland) |
 | [2267-check-if-there-is-a-valid-parentheses-string-path](https://github.com/ttahsin124-wq/house-of-chaos/tree/master/2267-check-if-there-is-a-valid-parentheses-string-path) |
 | [3665-twisted-mirror-path-count](https://github.com/ttahsin124-wq/house-of-chaos/tree/master/3665-twisted-mirror-path-count) |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/ttahsin124-wq/house-of-chaos/tree/master/3882-minimum-xor-path-in-a-grid) |
@@ -396,6 +399,7 @@
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/ttahsin124-wq/house-of-chaos/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [1254-number-of-closed-islands](https://github.com/ttahsin124-wq/house-of-chaos/tree/master/1254-number-of-closed-islands) |
 | [1267-count-servers-that-communicate](https://github.com/ttahsin124-wq/house-of-chaos/tree/master/1267-count-servers-that-communicate) |
+| [1992-find-all-groups-of-farmland](https://github.com/ttahsin124-wq/house-of-chaos/tree/master/1992-find-all-groups-of-farmland) |
 | [2097-valid-arrangement-of-pairs](https://github.com/ttahsin124-wq/house-of-chaos/tree/master/2097-valid-arrangement-of-pairs) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/ttahsin124-wq/house-of-chaos/tree/master/3331-find-subtree-sizes-after-changes) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/ttahsin124-wq/house-of-chaos/tree/master/3841-palindromic-path-queries-in-a-tree) |
