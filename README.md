@@ -54,6 +54,7 @@
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/ttahsin124-wq/house-of-chaos/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/ttahsin124-wq/house-of-chaos/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/ttahsin124-wq/house-of-chaos/tree/master/3841-palindromic-path-queries-in-a-tree) |
+| [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/ttahsin124-wq/house-of-chaos/tree/master/3872-longest-arithmetic-sequence-after-changing-at-most-one-element) |
 | [3875-construct-uniform-parity-array-i](https://github.com/ttahsin124-wq/house-of-chaos/tree/master/3875-construct-uniform-parity-array-i) |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/ttahsin124-wq/house-of-chaos/tree/master/3882-minimum-xor-path-in-a-grid) |
 | [3886-sum-of-sortable-integers](https://github.com/ttahsin124-wq/house-of-chaos/tree/master/3886-sum-of-sortable-integers) |
@@ -278,6 +279,7 @@
 | [1291-sequential-digits](https://github.com/ttahsin124-wq/house-of-chaos/tree/master/1291-sequential-digits) |
 | [2778-sum-of-squares-of-special-elements](https://github.com/ttahsin124-wq/house-of-chaos/tree/master/2778-sum-of-squares-of-special-elements) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/ttahsin124-wq/house-of-chaos/tree/master/3411-maximum-subarray-with-equal-products) |
+| [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/ttahsin124-wq/house-of-chaos/tree/master/3872-longest-arithmetic-sequence-after-changing-at-most-one-element) |
 | [3886-sum-of-sortable-integers](https://github.com/ttahsin124-wq/house-of-chaos/tree/master/3886-sum-of-sortable-integers) |
 ## Number Theory
 |  |
