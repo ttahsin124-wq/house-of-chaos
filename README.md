@@ -164,6 +164,7 @@
 | [0033-search-in-rotated-sorted-array](https://github.com/ttahsin124-wq/house-of-chaos/tree/master/0033-search-in-rotated-sorted-array) |
 | [0069-sqrtx](https://github.com/ttahsin124-wq/house-of-chaos/tree/master/0069-sqrtx) |
 | [0209-minimum-size-subarray-sum](https://github.com/ttahsin124-wq/house-of-chaos/tree/master/0209-minimum-size-subarray-sum) |
+| [0278-first-bad-version](https://github.com/ttahsin124-wq/house-of-chaos/tree/master/0278-first-bad-version) |
 | [1201-ugly-number-iii](https://github.com/ttahsin124-wq/house-of-chaos/tree/master/1201-ugly-number-iii) |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/ttahsin124-wq/house-of-chaos/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/ttahsin124-wq/house-of-chaos/tree/master/2089-find-target-indices-after-sorting-array) |
@@ -583,4 +584,8 @@
 |  |
 | ------- |
 | [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/ttahsin124-wq/house-of-chaos/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/ttahsin124-wq/house-of-chaos/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
